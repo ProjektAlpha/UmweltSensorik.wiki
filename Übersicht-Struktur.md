@@ -1,0 +1,6 @@
+![](https://github.com/ProjektAlpha/UmweltSensorik/blob/master/Architektur/Aktivit%C3%A4tsdiagramm%20Live%20Abfrage.jpg)
+![](https://github.com/ProjektAlpha/UmweltSensorik/blob/master/Architektur/Aktivit%C3%A4tsdiagramm%20Diagramm%20erzeugen.jpg)
+![](https://github.com/ProjektAlpha/UmweltSensorik/blob/master/Architektur/Aktivit%C3%A4tsdiagramm%20Messwerte%20speichern.jpg)
+![](https://github.com/ProjektAlpha/UmweltSensorik/blob/master/Architektur/Klassendiagramm%20final.jpg)
+![](https://github.com/ProjektAlpha/UmweltSensorik/blob/master/Architektur/Tabellenstruktur.jpg)
+![](https://github.com/ProjektAlpha/UmweltSensorik/blob/master/Architektur/SequenzDiagramm.jpg)
